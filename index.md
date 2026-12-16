@@ -13,6 +13,6 @@ Keep track of the dates that matter, and get told early enough to do something a
 
 Choose as many alerts as you like for each reminder, share reminders with family, and keep everything private: no account, no ads, no data collected.
 
-[Download on the App Store](https://apps.apple.com/app/idYOUR_APP_ID)
+[Download on the App Store](https://apps.apple.com/app/id6847938871)
 
 [Privacy Policy](privacy.html) · [Support](support.html)
