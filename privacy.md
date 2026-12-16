@@ -1,5 +1,5 @@
 ---
-Remind Me – Privacy Policy
+title: Remind Me – Privacy Policy
 ---
 
 # Privacy Policy
@@ -20,4 +20,4 @@ Remind Me does not collect, store or share any personal data.
 
 **Changes.** If this policy changes, the new version will be posted on this page with a new date.
 
-**Contact.** Questions? Email daily-helper-apps@hotmail.com
+**Contact.** Questions? Email [daily-helper-apps@hotmail.com](mailto:daily-helper-apps@hotmail.com).
